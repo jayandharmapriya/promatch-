@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PROᴍᴀᴛᴄʜ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">✦ PROᴍᴀᴛᴄʜ</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="freelancer.html">Freelancer</a>
+            <a href="client.html">Client</a>
+
+        </div>
+
+    </nav>
+
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+
+            <h3>Freelancer Panel</h3>
+
+            <a href="#overview">Overview</a>
+            <a href="#profile">My Profile</a>
+            <a href="#proposals">My Proposals</a>
+            <a href="#assignments">Active Projects</a>
+            <a href="#payments">Payments</a>
+
+        </aside>
+
+
+        <main class="dashboard-content">
+
+            <span class="subtitle">
+                FREELANCER WORKSPACE
+            </span>
+
+            <h1>Welcome Back!</h1>
+
+            <p class="description">
+                Manage your profile, proposals and AI projects.
+            </p>
+
+
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+
+                    <p>Proposals Submitted</p>
+
+                    <h2>12</h2>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <p>Active Projects</p>
+
+                    <h2>4</h2>
+
+                </div>
+
+
+                <div class="dashboard-card">
+
+                    <p>Total Earnings</p>
+
+                    <h2>$2,450</h2>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="content-box" id="profile">
+
+                <h2>My Profile</h2>
+
+                <h3>Alex Morgan</h3>
+
+                <p>AI Engineer</p>
+
+                <p>
+                    Skills: Machine Learning, Python, NLP, Generative AI
+                </p>
+
+                <button class="btn" onclick="showToast('Profile editor demo')">
+                    Edit Profile
+                </button>
+
+            </div>
+
+
+
+            <div class="content-box" id="proposals">
+
+                <h2>Recent Proposals</h2>
+
+                <table>
+
+                    <tr>
+                        <th>Project</th>
+                        <th>Bid Amount</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>Customer Sentiment Model</td>
+                        <td>$650</td>
+                        <td>Pending</td>
+                    </tr>
+
+                    <tr>
+                        <td>AI Support Chatbot</td>
+                        <td>$900</td>
+                        <td>Shortlisted</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sales Forecasting</td>
+                        <td>$500</td>
+                        <td>Pending</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+
+
+            <div class="content-box" id="assignments">
+
+                <h2>Active Projects</h2>
+
+                <p>AI Support Chatbot — In Progress</p>
+
+                <p>Product Recommendation Engine — In Progress</p>
+
+            </div>
+
+
+
+            <div class="content-box" id="payments">
+
+                <h2>Payment Information</h2>
+
+                <p>Available Balance: $840.00</p>
+
+                <p>Total Earnings: $2,450.00</p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <div id="toast" class="toast"></div>
+    <footer>
+
+        <p>
+            © 2026 PROᴍᴀᴛᴄʜ Freelancing Platform. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

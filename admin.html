@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | PROᴍᴀᴛᴄʜ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">✦ PROᴍᴀᴛᴄʜ</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="client.html">Client</a>
+            <a href="freelancer.html">Freelancer</a>
+            <a href="admin.html">Admin</a>
+        </div>
+
+    </nav>
+
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+
+            <h3>Admin Panel</h3>
+
+            <a href="#overview">Dashboard</a>
+            <a href="#users">User Management</a>
+            <a href="#projects">Project Management</a>
+            <a href="#payments">Payments</a>
+            <a href="#reports">Reports</a>
+
+        </aside>
+
+
+        <main class="dashboard-content">
+
+            <span class="subtitle">ADMIN CONTROL CENTER</span>
+
+            <h1>Platform Overview</h1>
+
+            <p class="description">
+                Manage users, projects and platform activities.
+            </p>
+
+
+
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <p>Registered Users</p>
+                    <h2>1,284</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Active Projects</p>
+                    <h2>96</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Total Revenue</p>
+                    <h2>$48,200</h2>
+                </div>
+
+            </div>
+
+
+
+
+            <div class="content-box" id="users">
+
+                <h2>User Management</h2>
+
+                <table>
+
+                    <tr>
+                        <th>User</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+
+                    <tr>
+                        <td>Alex Morgan</td>
+                        <td>Freelancer</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="text-btn" onclick="showToast('Demo: View user')">
+                                View
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Bright Labs</td>
+                        <td>Client</td>
+                        <td>Active</td>
+                        <td>
+                            <button class="text-btn" onclick="showToast('Demo: View client')">
+                                View
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Jordan Lee</td>
+                        <td>Freelancer</td>
+                        <td>Pending</td>
+                        <td>
+                            <button class="text-btn" onclick="showToast('Demo: Review account')">
+                                Review
+                            </button>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+
+
+
+            <div class="content-box" id="projects">
+
+                <h2>Project Management</h2>
+
+                <p>
+                    Monitor posted projects, project status and complaints.
+                </p>
+
+                <button class="btn" onclick="showToast('Demo: Moderation queue')">
+
+                    Review Projects
+
+                </button>
+
+            </div>
+
+
+
+
+            <div class="content-box" id="payments">
+
+                <h2>Payment Management</h2>
+
+                <p>Successful Transactions: 328</p>
+
+                <p>Pending Transactions: 12</p>
+
+                <p>Disputed Transactions: 2</p>
+
+            </div>
+
+
+
+
+            <div class="content-box" id="reports">
+
+                <h2>Reports & Analytics</h2>
+
+                <p>
+                    Generate project, freelancer, client and revenue reports.
+                </p>
+
+                <button class="btn" onclick="showToast('Connect database for live reports')">
+
+                    Generate Report
+
+                </button>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <div id="toast" class="toast"></div>
+    <footer>
+
+        <p>
+            © 2026 PROᴍᴀᴛᴄʜ Freelancing Platform. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

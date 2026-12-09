@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> PROᴍᴀᴛᴄʜ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">✦ PROᴍᴀᴛᴄʜ</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="freelancer.html">Freelancer</a>
+            <a href="client.html">Client</a>
+
+        </div>
+
+    </nav>
+
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+
+            <h3>Client Panel</h3>
+
+            <a href="#overview">Overview</a>
+            <a href="#post">Post Project</a>
+            <a href="#myprojects">My Projects</a>
+            <a href="#proposals">Proposals</a>
+            <a href="#billing">Billing</a>
+
+        </aside>
+
+
+        <main class="dashboard-content">
+
+            <span class="subtitle">CLIENT WORKSPACE</span>
+
+            <h1>Welcome, Client!</h1>
+
+            <p class="description">
+                Manage your AI projects and freelancers.
+            </p>
+
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <p>Posted Projects</p>
+                    <h2 id="clientProjectCount">4</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Proposals Received</p>
+                    <h2>18</h2>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Active Projects</p>
+                    <h2>2</h2>
+                </div>
+
+            </div>
+
+
+
+            <div class="content-box" id="post">
+
+                <h2>Post a New Project</h2>
+
+                <form id="projectForm">
+
+                    <label>Project Title</label>
+
+                    <input type="text" name="title" placeholder="Enter project title" required>
+
+
+                    <label>Project Category</label>
+
+                    <select name="category" required>
+
+                        <option value="Machine Learning">
+                            Machine Learning
+                        </option>
+
+                        <option value="Generative AI">
+                            Generative AI
+                        </option>
+
+                        <option value="Data Analytics">
+                            Data Analytics
+                        </option>
+
+                        <option value="Computer Vision">
+                            Computer Vision
+                        </option>
+
+                        <option value="NLP">
+                            NLP
+                        </option>
+
+                    </select>
+
+
+                    <label>Project Budget (USD)</label>
+
+                    <input type="number" name="budget" min="10" placeholder="Enter budget" required>
+
+
+                    <label>Project Deadline</label>
+
+                    <input type="date" name="deadline" required>
+
+
+                    <label>Project Description</label>
+
+                    <textarea name="description" rows="5" placeholder="Describe your project requirements..." required></textarea>
+
+
+                    <button type="submit" class="btn">
+                        Publish Project
+                    </button>
+
+                </form>
+
+            </div>
+
+
+
+            <div class="content-box" id="myprojects">
+
+                <h2>My Projects</h2>
+
+                <div id="clientProjects">
+
+                    <p>
+                        AI Document Assistant — Open
+                    </p>
+
+                    <p>
+                        Predictive Sales Dashboard — In Progress
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="content-box" id="proposals">
+
+                <h2>Received Proposals</h2>
+
+                <p>3 proposals are waiting for review.</p>
+
+            </div>
+
+
+
+
+            <div class="content-box" id="billing">
+
+                <h2>Billing Information</h2>
+
+                <p>Total Paid: $3,200</p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <div id="toast" class="toast"></div>
+    <footer>
+
+        <p>
+            © 2026 PROᴍᴀᴛᴄʜ Freelancing Platform. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/app.js?v=2"></script>
+
+</body>
+
+</html>
